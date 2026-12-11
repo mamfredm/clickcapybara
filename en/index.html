@@ -164,6 +164,13 @@ a.p-dark:hover{color:#12110d}
 .p-mark{background:linear-gradient(#fcba01,#fcba01) no-repeat 0 50% / 100% .94em;color:#12110d;padding:0 .12em}
 .p-row{transition:background .2s}
 .p-row:hover{background:#1a1812}
+/* Website package cards: lift and yellow edge on hover; outline buttons fill yellow */
+.pk-card{border:1px solid #4a4538;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.pk-card.pk-feat{border:3px solid #fcba01}
+.pk-card:hover{transform:translateY(-6px);border-color:#fcba01;box-shadow:0 22px 44px -24px rgba(252,186,1,.45)}
+.pk-out{transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .15s}
+.pk-out:hover,.pk-out:focus-visible{background:#fcba01;border-color:#fcba01!important;color:#12110d!important;transform:scale(1.04)}
+@media (prefers-reduced-motion: reduce){.pk-card,.pk-out{transition:none}.pk-card:hover{transform:none}.pk-out:hover{transform:none}}
 .p-pk{flex:1;cursor:pointer;border:0;border-radius:14px;min-height:48px;font:700 20px 'Space Grotesk',system-ui,sans-serif;transition:background .2s,color .2s}
 .p-pk:disabled{cursor:not-allowed}
 @media (prefers-reduced-motion: no-preference){
