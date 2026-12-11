@@ -1,0 +1,889 @@
+<!DOCTYPE html><html lang="de"><head>
+    <!-- Consent default (before GTM) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied',
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied'
+        });
+    </script>
+
+    <!-- Restore prior consent choices -->
+    <script>
+        (function() {
+            if (localStorage.getItem('silktideCookieChoice_analytics') === 'true') {
+                gtag('consent', 'update', { 'analytics_storage': 'granted' });
+            }
+            if (localStorage.getItem('silktideCookieChoice_advertising') === 'true') {
+                gtag('consent', 'update', {
+                    'ad_storage': 'granted',
+                    'ad_user_data': 'granted',
+                    'ad_personalization': 'granted'
+                });
+            }
+        })();
+    </script>
+
+    <!-- GTM -->
+    <!-- loaded after the page has rendered, so it does not slow down the first view on phones -->
+    <script>(function(w,d,s,l,i){var go=function(){if(w.__gtmLoaded)return;w.__gtmLoaded=1;w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);};
+    var later=function(){(w.requestIdleCallback||function(cb){setTimeout(cb,1)})(go,{timeout:2000});};
+    if(d.readyState==='complete')later();else w.addEventListener('load',later);
+    ['pointerdown','keydown','scroll'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true});});
+    })(window,document,'script','dataLayer','GTM-WK2WCGQH');</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website erstellen lassen in Düsseldorf · Festpreis ab 550 €</title>
+    <meta name="description" content="Website + Google-Unternehmensprofil zum Festpreis. Ohne laufende Kosten, ohne Cookie-Banner – gefunden bei Google, Maps und in der KI-Suche.">
+    <link rel="canonical" href="https://www.click-capybara.com/website-erstellen-lassen">
+    <link rel="alternate" hreflang="de" href="https://www.click-capybara.com/website-erstellen-lassen">
+    <link rel="alternate" hreflang="en" href="https://www.click-capybara.com/en/local-hero-kit">
+    <link rel="alternate" hreflang="x-default" href="https://www.click-capybara.com/website-erstellen-lassen">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Click-Capybara">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:title" content="Website erstellen lassen in Düsseldorf · Festpreis ab 550 €">
+    <meta property="og:description" content="Website + Google-Unternehmensprofil zum Festpreis. Ohne laufende Kosten, ohne Cookie-Banner – gefunden bei Google, Maps und in der KI-Suche.">
+    <meta property="og:url" content="https://www.click-capybara.com/website-erstellen-lassen">
+    <meta property="og:image" content="https://www.click-capybara.com/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Website erstellen lassen in Düsseldorf · Festpreis ab 550 €">
+    <meta name="twitter:description" content="Website + Google-Unternehmensprofil zum Festpreis. Ohne laufende Kosten, ohne Cookie-Banner – gefunden bei Google, Maps und in der KI-Suche.">
+    <meta name="twitter:image" content="https://www.click-capybara.com/assets/og-image.png">
+    <meta name="theme-color" content="#12110d">
+    <link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+    <!-- Self-hosted fonts (no request to Google) -->
+    <link rel="preload" as="font" type="font/woff" href="/vendor/fonts/space-grotesk-latin.woff" crossorigin="">
+
+    <!-- Site styles (inlined by build.js) -->
+    <style>/* Click-Capybara – site styles (redesign "Bühne").
+   Layout of the page sections lives as inline styles in _templates/*.html (taken 1:1 from the approved design);
+   this file holds fonts, shared components, states, animations and small-screen rules. */
+@font-face{font-family:'Space Grotesk';src:url('/vendor/fonts/space-grotesk-latin.woff') format('woff');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('/vendor/fonts/jetbrains-mono-latin.woff') format('woff');font-weight:400 500;font-style:normal;font-display:swap}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#12110d;color:#f4f0e6;font-family:'Space Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%}
+[hidden]{display:none !important}
+:focus-visible{outline:3px solid #fcba01;outline-offset:3px}
+.contact :focus-visible{outline-color:#12110d}
+.contact-card :focus-visible{outline-color:#fcba01}
+.skip-link{position:absolute;left:-9999px;top:0;background:#fcba01;color:#12110d;padding:12px 16px;font-weight:700;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+.page{background:#12110d;color:#f4f0e6;overflow:hidden}
+
+/* ---------- design (from the approved drafts) ---------- */
+body{margin:0}
+a{color:#f4f0e6}a:hover{color:#fcba01}
+.c-logo{background:none;border:0;padding:0;cursor:pointer;display:flex;align-items:center;gap:10px;font:700 20px 'Space Grotesk',system-ui,sans-serif;color:#f4f0e6;min-height:44px}
+.c-caret{display:inline-block;width:10px;height:20px;background:#fcba01}
+.c-card{transition:transform .25s cubic-bezier(.2,.8,.2,1), border-color .25s}
+.c-card:hover{transform:translateY(-6px);border-color:#fcba01;color:#f4f0e6}
+.c-card .c-num{transition:color .25s}
+.c-card:hover .c-num{color:#fcba01}
+.c-card .c-go{transition:transform .25s}
+.c-card:hover .c-go{transform:translateX(6px)}
+.c-video{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.c-video:hover{transform:rotate(0deg)}
+.c-cta{transition:transform .15s}
+.c-cta:hover{transform:scale(1.04);color:#12110d}
+.c-mark{background:linear-gradient(#fcba01,#fcba01) no-repeat 0 50% / 100% .94em;color:#12110d;padding:0 .12em}
+.c-cta-dark{transition:transform .15s}
+.c-cta-dark:hover{transform:scale(1.04);color:#f4f0e6}
+a.c-dark:hover{color:#12110d}
+.x-nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:15px;font-weight:500}
+.x-burger{display:none;background:none;border:2px solid #f4f0e6;border-radius:12px;width:48px;height:48px;align-items:center;justify-content:center;cursor:pointer;color:#f4f0e6;padding:0}
+@media (max-width:1240px){
+.x-burger{display:flex}
+.site-header .x-nav{display:none;flex-direction:column;align-items:stretch;gap:0;width:100%;order:3;margin-left:0;padding:4px 0 20px;font-size:20px}
+.site-header .x-nav.open{display:flex}
+.site-header .x-nav a.nl{padding:16px 0 !important;border-bottom:1px solid #3a352b}
+.site-header .x-nav a.nl[aria-current="page"]{border-bottom-color:#3a352b;color:#fcba01}
+.x-nav .btn-cta{margin-top:24px;text-align:center;padding:16px 20px;font-size:17px}
+.site-header .hdr-tools{order:2;margin-left:auto;gap:10px}
+.lang{font-size:14px}
+.lang a{padding:12px 6px}
+}
+@media (max-width:600px){
+section,header,footer{padding-left:20px !important;padding-right:20px !important}
+main > section:first-of-type{padding-top:20px !important}
+}
+
+.c-load{visibility:hidden}
+.c-type{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;width:30ch}
+@media (prefers-reduced-motion: no-preference){
+.c-caret{animation:cBlink 1s steps(1) infinite}
+.c-track{animation:cMarquee 32s linear infinite}
+.play .c-load{animation:cLoad 5.4s cubic-bezier(.7,0,.2,1) both}
+.play .c-rise{animation:cRise .55s cubic-bezier(.7,0,.2,1) 2.9s both}
+.play .c-word{animation:cUp .5s cubic-bezier(.2,.8,.2,1) 3.35s both, cPress .3s ease 4.3s}
+.play .c-cur{animation:cCur .5s cubic-bezier(.3,.8,.3,1) 3.8s both}
+.play .c-type{animation:cType 1.5s steps(30) .3s both}
+.play .c-result{animation:cUp .4s ease 2s both}
+.play .c-up{animation:cSlide .8s cubic-bezier(.2,.8,.2,1) both}
+.play .c-mark{animation:cMark .6s cubic-bezier(.6,0,.2,1) 6s both}
+}
+@keyframes cBlink{50%{opacity:0} }
+@keyframes cMarquee{to{transform:translateX(-50%)} }
+@keyframes cLoad{0%,87%{visibility:visible;transform:translateY(0)} 100%{visibility:hidden;transform:translateY(-100%)} }
+@keyframes cRise{from{transform:translateY(100%)} to{transform:translateY(0)} }
+@keyframes cPress{50%{transform:scale(.93)} }
+@keyframes cCur{from{opacity:0;transform:translate(160px,150px)} to{opacity:1;transform:translate(0,0)} }
+@keyframes cType{from{width:0} to{width:30ch} }
+@keyframes cSlide{from{transform:translateY(24px)} to{transform:none} }
+@keyframes cUp{from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:none} }
+@keyframes cMark{from{background-size:0% 100%;color:#f4f0e6} to{background-size:100% 100%;color:#12110d} }
+.l5-caret{display:inline-block;width:10px;height:20px;background:#fcba01}
+.l5-tab{cursor:pointer;border:0;text-align:left;padding:18px 24px;border-radius:18px;display:flex;flex-direction:column;gap:8px;min-height:44px;transition:background .2s,color .2s,transform .2s}
+.l5-tab:hover{transform:translateX(6px)}
+.l5-cta{transition:transform .15s}
+.l5-cta:hover{transform:scale(1.04);color:#12110d}
+@media (prefers-reduced-motion: no-preference){
+.l5-caret{animation:l5Blink 1s steps(1) infinite}
+.l5-panel{animation:l5In .35s cubic-bezier(.2,.8,.2,1)}
+}
+@keyframes l5Blink{50%{opacity:0} }
+@keyframes l5In{from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
+.p-caret{display:inline-block;width:10px;height:20px;background:#fcba01}
+.p-cta{transition:transform .15s}
+.p-cta:hover{transform:scale(1.04);color:#12110d}
+.p-cta-dark{transition:transform .15s}
+.p-cta-dark:hover{transform:scale(1.04);color:#f4f0e6}
+a.p-dark:hover{color:#12110d}
+.p-mark{background:linear-gradient(#fcba01,#fcba01) no-repeat 0 50% / 100% .94em;color:#12110d;padding:0 .12em}
+.p-row{transition:background .2s}
+.p-row:hover{background:#1a1812}
+.p-pk{flex:1;cursor:pointer;border:0;border-radius:14px;min-height:48px;font:700 20px 'Space Grotesk',system-ui,sans-serif;transition:background .2s,color .2s}
+.p-pk:disabled{cursor:not-allowed}
+@media (prefers-reduced-motion: no-preference){
+.p-caret{animation:pBlink 1s steps(1) infinite}
+.p-track{animation:pMarquee 32s linear infinite}
+.p-up{animation:pUp .8s cubic-bezier(.2,.8,.2,1) both}
+.p-mark{animation:pMark .6s cubic-bezier(.6,0,.2,1) .9s both}
+}
+@keyframes pBlink{50%{opacity:0} }
+@keyframes pMarquee{to{transform:translateX(-50%)} }
+@keyframes pUp{from{transform:translateY(18px)} to{transform:none} }
+@keyframes pMark{from{background-size:0% .94em;color:#f4f0e6} to{background-size:100% .94em;color:#12110d} }
+.pr-tab{cursor:pointer;border:0;border-radius:999px;padding:12px 22px;min-height:44px;font:700 17px 'Space Grotesk',system-ui,sans-serif;transition:background .2s,color .2s}
+@media (prefers-reduced-motion: no-preference){ .pr-panel{animation:pUp .35s cubic-bezier(.2,.8,.2,1)} }
+
+/* ---------- header / navigation ---------- */
+.site-header{max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.x-nav{order:2;margin-left:auto}
+.hdr-tools{order:3;display:flex;align-items:center;gap:20px}
+.site-header .nav-cta{display:none}
+.site-logo{display:flex;align-items:center;gap:10px;font:700 20px 'Space Grotesk',system-ui,sans-serif;text-decoration:none;min-height:44px;color:#f4f0e6}
+.site-logo:hover{color:#f4f0e6}
+.site-logo img{display:block}
+.caret{display:inline-block;width:10px;height:20px;background:#fcba01;flex:none}
+@keyframes caretBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion: no-preference){.caret{animation:caretBlink 1s steps(1) infinite}}
+.x-nav a.nl{text-decoration:none;padding:12px 0 8px;border-bottom:2px solid transparent}
+.x-nav a.nl[aria-current="page"]{border-bottom-color:#fcba01}
+.lang{display:inline-flex;align-items:center;font:400 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293;white-space:nowrap}
+.lang a{color:#a8a293;text-decoration:none;padding:12px 2px}
+.lang a.font-bold{color:#f4f0e6;font-weight:500}
+.btn-cta{display:inline-block;background:#fcba01;color:#12110d;padding:12px 20px;border-radius:999px;font:700 15px 'Space Grotesk',system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn-cta:hover{transform:scale(1.04);color:#12110d}
+.btn-block{display:block;width:100%;padding:17px 28px;font-size:17px;min-height:52px}
+.btn-block:hover{transform:scale(1.02)}
+
+/* ---------- tabs / toggles ---------- */
+.l5-tab{background:#1e1c16;color:#f4f0e6}
+.l5-tab[aria-pressed="true"]{background:#fcba01;color:#12110d}
+.pr-tab{background:transparent;color:#f4f0e6}
+.pr-tab[aria-pressed="true"]{background:#fcba01;color:#12110d}
+.p-pk{background:#1e1c16;color:#f4f0e6}
+.p-pk[aria-pressed="true"]{background:#fcba01;color:#12110d}
+.p-pk:disabled{opacity:.35}
+.tab-panel{width:100%;display:flex}
+#ads-calc input[type="range"]{margin:0}
+
+/* ---------- hero video ---------- */
+.vid-sound{position:absolute;right:12px;bottom:12px;background:rgba(18,17,13,.85);color:#f4f0e6;border:1px solid #fcba01;border-radius:999px;padding:10px 16px;min-height:44px;font:500 14px 'Space Grotesk',system-ui,sans-serif;cursor:pointer}
+.vid-sound[aria-pressed="true"]{background:#fcba01;color:#12110d}
+
+/* ---------- intro: covers the viewport, not the whole document ---------- */
+.c-load{position:fixed !important;inset:0;z-index:60 !important;padding:0 24px !important;justify-content:center}
+.c-rise{padding:0 24px !important;align-items:center !important}
+
+/* ---------- contact band ---------- */
+.contact{background:#fcba01;color:#12110d}
+.contact-inner{max-width:1200px;margin:0 auto;padding:88px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:48px;align-items:start}
+.contact-copy{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.contact h2{margin:0;font:700 clamp(36px,5vw,64px)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.035em}
+.contact-lead{margin:0;max-width:460px;font-size:18px;line-height:1.55}
+.contact-checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-size:18px;font-weight:500}
+.contact-checks li{display:flex;gap:14px;align-items:flex-start}
+.contact-checks svg{flex:none}
+.contact-direct{display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:16px}
+.contact-direct a{color:#12110d;font-weight:700;font-size:20px;padding:10px 0}
+.contact-direct a:hover{color:#12110d}
+.contact-note{font-size:15px}
+.contact-card{position:relative;background:#12110d;color:#f4f0e6;border-radius:28px;padding:clamp(24px,4vw,40px);overflow:hidden}
+#contact-form{display:flex;flex-direction:column;gap:18px;transition:opacity .4s}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label{font:500 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.field input,.field select,.field textarea{width:100%;box-sizing:border-box;background:#1e1c16;border:1px solid #4a4538;color:#f4f0e6;border-radius:12px;padding:14px 16px;font:400 16px 'Space Grotesk',system-ui,sans-serif}
+.field select{min-height:50px}
+.field textarea{resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#8f897b}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#fcba01;outline:none}
+.form-note{margin:0;font-size:14px;line-height:1.5;color:#a8a293}
+.form-note a{color:#a8a293}
+#form-success{position:absolute;inset:0;background:#12110d;border-radius:28px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:16px;align-items:flex-start;justify-content:center;opacity:0;pointer-events:none;transition:opacity .5s}
+#form-success h3{margin:0;font:700 34px/1.1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.02em}
+#form-success p{margin:0;font-size:17px;line-height:1.55;color:#d6d1c4}
+#form-success a{color:#fcba01;font-weight:500;padding:12px 0}
+.cc-form-error{color:#ff9d8a !important}
+
+/* ---------- reviews (switched off in index.html until real reviews exist) ---------- */
+.reviews{max-width:1200px;margin:0 auto;padding:0 32px 96px}
+.reviews-inner{border-top:1px solid #4a4538;border-bottom:1px solid #4a4538;padding:32px 0;display:flex;flex-wrap:wrap;gap:28px 56px;align-items:flex-start}
+.reviews-head{flex:0 1 230px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.5;color:#d6d1c4}
+.reviews-head h2{margin:0;font:500 14px 'JetBrains Mono',ui-monospace,monospace;color:#fcba01}
+.reviews blockquote{flex:1 1 300px;margin:0;display:flex;flex-direction:column;gap:12px}
+.reviews blockquote p{margin:0;font-size:18px;line-height:1.5}
+.reviews blockquote footer{font:400 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+
+/* ---------- footer ---------- */
+.site-footer{max-width:1200px;margin:0 auto;padding:48px 24px 40px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:14px;color:#a8a293}
+.site-footer-brand{display:flex;align-items:center;gap:10px;color:#f4efe2;font-weight:600;font-size:16px;margin-bottom:12px}
+.site-footer-links,.site-footer-legal{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 22px}
+.site-footer-links a{color:#f4efe2;font-size:15px;padding:10px 0}
+.site-footer-legal a,.site-footer-cc{color:#a8a293;padding:10px 0}
+.site-footer-cc{background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer}
+.site-footer a:hover,.site-footer-cc:hover{color:#fcba01}
+.site-footer a.site-footer-li{display:inline-flex;align-items:center;gap:7px}
+.site-footer-copy{margin:14px 0 0;font-size:13px;color:#8a8473}
+/* the round cookie button stays only for visitors who have not accepted everything; the footer then keeps room for it */
+html.cc-all #silktide-cookie-icon{display:none !important}
+@media (max-width:899px){html:not(.cc-all) .site-footer{padding-bottom:104px}}
+
+/* ---------- legal pages (Impressum, Datenschutz) ---------- */
+.legal{max-width:820px;margin:0 auto;padding:48px 32px 96px;font-size:17px;line-height:1.65;color:#d6d1c4}
+.legal section,.legal .container,.legal div{padding-left:0 !important;padding-right:0 !important}
+.legal h1{margin:0 0 8px;font:700 clamp(40px,6vw,72px)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.04em;color:#f4f0e6}
+.legal h2{margin:40px 0 12px;font:700 24px/1.2 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.02em;color:#f4f0e6}
+.legal h3{margin:28px 0 8px;font:700 19px/1.3 'Space Grotesk',system-ui,sans-serif;color:#f4f0e6}
+.legal p{margin:0 0 14px}
+.legal ul,.legal ol{margin:0 0 14px;padding-left:22px}
+.legal li{margin-bottom:6px}
+.legal a{color:#fcba01;overflow-wrap:anywhere}
+.legal strong{color:#f4f0e6}
+.legal table{border-collapse:collapse;width:100%;margin:0 0 14px}
+.legal th,.legal td{border-bottom:1px solid #4a4538;padding:10px 12px 10px 0;text-align:left;vertical-align:top}
+
+/* ---------- tools & scripts page ---------- */
+.ts-k{font:500 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.ts-s{font:400 12px/1.4 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.ts-card{display:flex;flex-direction:column;gap:16px;background:#1a1812;border:1px solid #4a4538;border-radius:20px;padding:24px;min-width:0}
+.ts-scroll{overflow-x:auto}
+.ts-table{width:100%;border-collapse:collapse;font:400 13px 'JetBrains Mono',ui-monospace,monospace;white-space:nowrap}
+.ts-table th{text-align:left;color:#a8a293;font-weight:500;padding:8px 12px 8px 0;border-bottom:1px solid #4a4538}
+.ts-table td{padding:10px 12px 10px 0;border-bottom:1px solid #2e2a21}
+.ts-table .ok{color:#7ddc9f}.ts-table .warn{color:#fcba01}.ts-table .err{color:#e8824a}
+.ts-calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:32px 48px;border:2px solid #fcba01;border-radius:24px;padding:clamp(20px,3vw,36px)}
+.ts-calc-col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.ts-calc-wide{grid-column:1/-1;display:flex;flex-direction:column;gap:14px;border-top:1px solid #4a4538;padding-top:24px;min-width:0}
+.ts-slider{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:baseline}
+.ts-slider input{grid-column:1/-1;width:100%;accent-color:#fcba01;height:28px;margin:0}
+.ts-out{font:700 22px 'Space Grotesk',system-ui,sans-serif}
+.ts-note{margin:4px 0 0;font-size:15px;line-height:1.55;color:#d6d1c4}
+.ts-note strong{color:#f4f0e6}
+.ts-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ts-metrics-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ts-metric{display:flex;flex-direction:column;gap:6px;background:#1a1812;border-radius:14px;padding:14px 16px;min-width:0}
+.calc-metric-val{margin:0;font:700 24px/1.1 'Space Grotesk',system-ui,sans-serif;overflow-wrap:anywhere}
+.calc-ok{color:#7ddc9f}.calc-warn{color:#fcba01}.calc-err{color:#e8824a}
+.ts-legend{display:flex;flex-wrap:wrap;gap:8px 18px;font:400 12px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.ts-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.ts-code{margin:0;padding:20px;overflow-x:auto;font:400 13px/1.7 'JetBrains Mono',ui-monospace,monospace;color:#d6d1c4}
+.ts-code .c{color:#8a8473}.ts-code .k{color:#fcba01}.ts-code .f{color:#7ddc9f}.ts-code .s{color:#e8c98a}
+@media (max-width:480px){.ts-metrics-3{grid-template-columns:1fr}.calc-metric-val{font-size:21px}}
+
+/* ---------- small screens: header (kept last so it wins over the base rules) ---------- */
+@media (max-width:1240px){
+.site-header .hdr-cta{display:none}
+.site-header .nav-cta{display:block}
+.site-header{gap:8px 12px}
+.site-header .lang{font-size:14px}
+.site-header .lang a{padding:12px 6px}
+}
+@media (max-width:600px){
+.site-header{padding-top:12px;padding-bottom:12px}
+.site-logo{font-size:clamp(16px,4.7vw,20px);gap:8px}
+.site-logo img{width:32px;height:32px}
+.x-burger{width:44px;height:44px}
+}
+@media (max-width:400px){
+.site-header{padding-left:16px !important;padding-right:16px !important}
+.site-header .hdr-tools{gap:6px}
+.site-header .lang a{padding:12px 3px}
+.site-logo .caret{width:8px}
+}
+@media (max-width:340px){
+.site-logo{font-size:15px}
+.site-logo .caret{display:none}
+}
+
+/* tab panels: leave room above when scrolled to after a tap */
+[data-panel]{scroll-margin-top:16px}
+
+/* cookie banner waits until the start animation has finished (class set by the inline script on the home page) */
+html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !important}
+
+/* ---------- google ads cost page: contribution-margin calculator ---------- */
+.db-calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:36px 56px;border:3px solid #fcba01;border-radius:28px;padding:clamp(20px,3.2vw,40px)}
+.db-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.db-mode{display:flex;gap:8px}
+.db-mode .p-pk{flex:1}
+.db-field{display:flex;flex-direction:column;gap:6px}
+.db-label{font-size:16px;color:#d6d1c4}
+.db-input{display:flex;align-items:center;background:#1a1812;border:1px solid #4a4538;border-radius:14px;padding:0 16px}
+.db-input:focus-within{border-color:#fcba01}
+.db-input input{flex:1;min-width:0;background:none;border:0;outline:0;color:#f4f0e6;font:700 24px 'Space Grotesk',system-ui,sans-serif;padding:12px 0;min-height:52px;-moz-appearance:textfield;appearance:textfield}
+.db-input input::-webkit-outer-spin-button,.db-input input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.db-unit{font:500 16px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293;padding-left:10px}
+.db-check{display:flex;gap:12px;align-items:center;min-height:44px;font-size:16px;cursor:pointer}
+.db-check input{width:22px;height:22px;accent-color:#fcba01;flex:none}
+.db-verdict{margin:0;font:700 clamp(20px,2.2vw,26px)/1.25 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.01em;min-height:2.5em}
+.db-rows{display:flex;flex-direction:column}
+.db-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-top:1px solid #4a4538}
+.db-row[hidden]{display:none}
+.db-rl{display:flex;flex-direction:column;gap:3px;font-size:16px;color:#d6d1c4}
+.db-rv{font:500 18px 'Space Grotesk',system-ui,sans-serif;text-align:right;white-space:nowrap}
+.db-row-big{border-top:2px solid #fcba01}
+.db-row-big .db-rv{font-weight:700;font-size:26px}
+.db-ok{color:#7ddc9f}.db-warn{color:#fcba01}.db-err{color:#e8824a}
+.db-faqs{border-top:2px solid #f4f0e6}
+.db-faq{border-bottom:1px solid #4a4538}
+.db-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font:700 clamp(19px,2.2vw,24px)/1.25 'Space Grotesk',system-ui,sans-serif}
+.db-faq summary::-webkit-details-marker{display:none}
+.db-faq summary::after{content:'+';font:400 28px 'JetBrains Mono',ui-monospace,monospace;color:#fcba01;flex:none}
+.db-faq[open] summary::after{content:'−'}
+.db-faq p{margin:0 0 24px;max-width:720px;font-size:17px;line-height:1.6;color:#d6d1c4}
+
+/* cookie banner without the provider's logo and credit link (MIT-licensed; the notice in the vendored file stays) */
+#silktide-banner a.silktide-logo{display:none !important}
+#silktide-modal footer a[href*="silktide.com"]{display:none !important}
+
+/* ---------- case study ---------- */
+.cs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cs-scroll{overflow-x:auto;border-top:2px solid #f4f0e6}
+.cs-table{width:100%;border-collapse:collapse;min-width:520px}
+.cs-table th,.cs-table td{text-align:right;padding:18px 0 18px 20px;border-bottom:1px solid #4a4538;white-space:nowrap}
+.cs-table thead th{font:500 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.cs-table tbody th{text-align:left;padding-left:0;font:400 17px 'Space Grotesk',system-ui,sans-serif;color:#d6d1c4}
+.cs-table td{font:700 clamp(18px,2.2vw,24px) 'Space Grotesk',system-ui,sans-serif}
+.cs-table td:nth-child(2){color:#a8a293;font-weight:500}
+.cs-table td.ok{color:#7ddc9f}.cs-table td.warn{color:#fcba01}
+.cs-notes{display:flex;flex-direction:column;gap:8px;margin-top:20px;max-width:760px}
+.cs-notes p{margin:0;font:400 14px/1.6 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.cs-notes a{color:#fcba01}
+.cs-chart{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:clamp(4px,1.2vw,14px);height:280px;align-items:end;border-bottom:1px solid #4a4538;padding-top:28px}
+.cs-m{display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;min-width:0}
+.cs-bars{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:3px}
+.cs-b{position:relative;flex:1;max-width:26px;border-radius:5px 5px 0 0}
+.cs-prev{background:#4a4538}.cs-cur{background:#fcba01}
+.cs-cur i{position:absolute;left:50%;bottom:100%;transform:translate(-50%,-4px);font:500 12px 'JetBrains Mono',ui-monospace,monospace;font-style:normal;color:#f4f0e6}
+.cs-ml{font:400 12px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293;padding-bottom:8px}
+.cs-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font:400 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.cs-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}
+.cs-call{background:#fcba01;color:#12110d;border-radius:28px;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.cs-call-big{margin:0;font:700 clamp(32px,4.6vw,60px)/1.02 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.03em}
+.cs-call-text{margin:0;max-width:680px;font-size:18px;line-height:1.55}
+.cs-call-btn{display:inline-block;background:#12110d;color:#f4f0e6;padding:16px 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;margin-top:6px}
+.cs-faq-link{display:inline-block;margin:-10px 0 24px;color:#fcba01;font-weight:500;padding:8px 0}
+.cs-teaser{display:flex;flex-direction:column;gap:18px;border:2px solid #fcba01;border-radius:28px;padding:clamp(24px,3.4vw,44px);text-decoration:none;color:#f4f0e6;transition:background .2s}
+.cs-teaser:hover{background:#1a1812}
+.cs-teaser-k{font:500 14px 'JetBrains Mono',ui-monospace,monospace;color:#fcba01}
+.cs-teaser-h{font:700 clamp(30px,4vw,52px)/1.05 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.03em}
+.cs-teaser-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px 32px;border-top:1px solid #4a4538;padding-top:20px}
+.cs-teaser-nums span{display:flex;flex-direction:column;gap:4px}
+.cs-teaser-nums b{font:700 clamp(24px,2.8vw,34px) 'Space Grotesk',system-ui,sans-serif}
+.cs-teaser-nums i{font:400 13px 'JetBrains Mono',ui-monospace,monospace;font-style:normal;color:#a8a293}
+.cs-teaser-go{font-weight:500;color:#fcba01;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:600px){.cs-chart{height:220px}.cs-cur i{font-size:10px}.cs-ml{font-size:10px}}
+@media (max-width:600px){
+.cs-table{min-width:0}
+.cs-table th,.cs-table td{padding:14px 0 14px 10px}
+.cs-table tbody th{white-space:normal;font-size:15px;line-height:1.3}
+.cs-table td{font-size:15px}
+.cs-table thead th{font-size:11px}
+}
+
+.cs-linewrap{border-top:2px solid #f4f0e6;padding-top:20px}
+.cs-line{width:100%;height:auto;display:block}
+.cs-ax{font:400 12px 'JetBrains Mono',ui-monospace,monospace;fill:#a8a293}
+.cs-end{font:700 22px 'Space Grotesk',system-ui,sans-serif}
+@media (max-width:600px){.cs-ax{font-size:20px}.cs-end{font-size:30px}.cs-mon:nth-of-type(even){display:none}}
+
+/* ---------- tools hub ---------- */
+.th-list{border-top:2px solid #f4f0e6;display:flex;flex-direction:column}
+.th-card{display:grid;grid-template-columns:48px minmax(0,1.1fr) minmax(0,1.3fr) auto;gap:12px 36px;align-items:center;padding:30px 12px 30px 0;border-bottom:1px solid #4a4538;text-decoration:none;color:#f4f0e6;transition:background .2s,padding .2s}
+.th-card:hover{background:#1a1812;padding-left:16px}
+.th-n{font:500 14px 'JetBrains Mono',ui-monospace,monospace;color:#fcba01}
+.th-main{display:flex;flex-direction:column;gap:8px}
+.th-kind{font:400 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.th-title{font:700 clamp(22px,2.6vw,32px)/1.12 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.02em}
+.th-text{font-size:16px;line-height:1.55;color:#d6d1c4}
+.th-go{font-weight:700;color:#12110d;background:#fcba01;border-radius:999px;padding:12px 20px;white-space:nowrap;font-size:15px}
+@media (max-width:900px){.th-card{grid-template-columns:32px minmax(0,1fr);padding-right:0}.th-text,.th-go{grid-column:2}.th-go{justify-self:start}.th-card:hover{padding-left:0;background:none}}
+
+/* ---------- price tag (Google Ads hero) ---------- */
+.ptag-wrap{display:flex;justify-content:center;align-items:flex-end;padding:8px 0 4px}
+.ptag{position:relative;display:flex;flex-direction:column;gap:4px;background:#fcba01;color:#12110d;border-radius:22px;padding:34px 34px 30px 64px;max-width:380px;width:100%;transform:rotate(-3deg);box-shadow:10px 12px 0 #2e2a21;clip-path:polygon(34px 0,100% 0,100% 100%,34px 100%,0 50%)}
+.ptag-hole{position:absolute;left:30px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#12110d}
+.ptag-k{font:500 14px 'JetBrains Mono',ui-monospace,monospace}
+.ptag-v{font:700 clamp(44px,5vw,64px)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.04em}
+.ptag-u{font:500 15px 'JetBrains Mono',ui-monospace,monospace}
+.ptag-line{height:2px;background:#12110d;opacity:.25;margin:14px 0 10px}
+.ptag-b{font:700 18px/1.3 'Space Grotesk',system-ui,sans-serif}
+@media (max-width:600px){.ptag{transform:rotate(-2deg);padding:28px 24px 24px 56px}}
+
+/* case study: before/after comparison */
+.cs-cmps{border-top:2px solid #f4f0e6;display:flex;flex-direction:column}
+.cs-cmp{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px 40px;align-items:center;padding:26px 0;border-bottom:1px solid #4a4538}
+.cs-cmp-l{display:flex;flex-direction:column;gap:6px;font:700 clamp(20px,2.2vw,26px)/1.15 'Space Grotesk',system-ui,sans-serif;letter-spacing:-0.02em}
+.cs-cmp-l .ts-s{font-size:14px;color:#fcba01}
+.cs-cmp-bars{display:flex;flex-direction:column;gap:10px;min-width:0}
+.cs-cmp-row{display:grid;grid-template-columns:64px minmax(0,1fr) 96px;gap:12px;align-items:center}
+.cs-cmp-k{font:400 12px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.cs-cmp-track{display:block;height:22px;background:#1a1812;border-radius:6px;overflow:hidden}
+.cs-cmp-bar{display:block;height:100%;border-radius:6px}
+.cs-cmp-v{font:500 16px 'Space Grotesk',system-ui,sans-serif;text-align:right;color:#a8a293;white-space:nowrap}
+.cs-cmp-strong{font-weight:700;color:#f4f0e6;font-size:18px}
+@media (max-width:700px){.cs-cmp{grid-template-columns:1fr}.cs-cmp-row{grid-template-columns:56px minmax(0,1fr) 84px;gap:8px}}
+
+/* ---------- comparison: site builder vs kit ---------- */
+.vs-score{display:flex;flex-wrap:wrap;gap:10px 14px;margin-bottom:22px}
+.vs-score span{border-radius:999px;padding:10px 18px;font:500 15px 'Space Grotesk',system-ui,sans-serif}
+.vs-score b{font-weight:700;font-size:18px}
+.vs-score-k{background:#fcba01;color:#12110d}
+.vs-score-b{border:1px solid #4a4538;color:#a8a293}
+.vs{display:flex;flex-direction:column}
+.vs-row{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr) minmax(0,1.1fr);gap:0 28px;border-bottom:1px solid #4a4538;align-items:stretch}
+.vs-row:last-child{border-bottom:0}
+.vs-l{padding:22px 0;font:700 19px/1.25 'Space Grotesk',system-ui,sans-serif}
+.vs-c{padding:22px 0;display:flex;flex-direction:column;gap:6px;font-size:16px;line-height:1.45;color:#8a8473}
+.vs-k{padding:22px 24px;background:#1a1812;border-left:2px solid #fcba01;border-right:2px solid #fcba01}
+.vs-head{border-bottom:0}
+.vs-head .vs-l,.vs-head .vs-c{padding-top:16px;padding-bottom:16px}
+.vs-head .vs-c{font:500 13px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293}
+.vs-head .vs-k{border-top:2px solid #fcba01;border-radius:18px 18px 0 0;font:700 20px 'Space Grotesk',system-ui,sans-serif;color:#fcba01}
+.vs-row:last-child .vs-k{border-bottom:2px solid #fcba01;border-radius:0 0 18px 18px}
+.vs-t{display:flex;gap:12px;align-items:flex-start}
+.vs-chk{flex:none;margin-top:1px}
+.vs-on{color:#f4f0e6;font-weight:600;font-size:17px}
+.vs-tag{display:none;font:500 12px 'JetBrains Mono',ui-monospace,monospace;color:#a8a293;font-weight:400}
+@media (max-width:760px){
+.vs-head{display:none}
+.vs-row{grid-template-columns:1fr 1fr;gap:0 12px;padding:18px 0 0;border-bottom:0}
+.vs-l{grid-column:1/-1;padding:0 0 10px}
+.vs-tag{display:block}
+.vs-c{padding:12px 0 18px;font-size:14px}
+.vs-on{font-size:15px}
+.vs-k,.vs-row:last-child .vs-k{padding:12px 14px 18px;border:2px solid #fcba01;border-radius:14px}
+.vs-t{gap:8px}
+.vs-chk{width:18px;height:18px}
+}
+</style>
+
+    <!-- Cookie banner -->
+    <link rel="stylesheet" id="silktide-consent-manager-css" href="/vendor/silktide/silktide-consent-manager.css?v=43d00ce992" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/vendor/silktide/silktide-consent-manager.css?v=43d00ce992"></noscript>
+    <script src="/vendor/silktide/silktide-consent-manager.js?v=89cb87468e" defer=""></script>
+    <script>window.addEventListener('load', function () {
+
+    /* hide the round cookie button when statistics and advertising are both accepted; the footer link stays */
+    function ccSync(){ try{ var ok=['analytics','advertising'].every(function(t){return localStorage.getItem('silktideCookieChoice_'+t)==='true'}); document.documentElement.classList.toggle('cc-all',ok);}catch(e){} }
+    ccSync();
+    silktideCookieBannerManager.updateCookieBannerConfig({
+        onAcceptAll: ccSync, onRejectAll: ccSync, onPreferencesClose: function(){ setTimeout(ccSync,0); },
+        background: { showBackground: true },
+        cookieIcon: { position: "bottomLeft" },
+        cookieTypes: [
+            { id: "necessary", name: "Notwendig",
+              description: "<p>Diese Cookies sind für die Funktion der Website nötig und lassen sich nicht abschalten.</p>",
+              required: true, onAccept: function() {} },
+            { id: "analytics", name: "Statistik",
+              description: "<p>Diese Cookies helfen mir zu verstehen, wie Besucher die Website nutzen.</p>",
+              required: false,
+              onAccept: function() { gtag('consent','update',{analytics_storage:'granted'}); dataLayer.push({event:'consent_accepted_analytics'}); },
+              onReject: function() { gtag('consent','update',{analytics_storage:'denied'}); } },
+            { id: "advertising", name: "Werbung",
+              description: "<p>Diese Cookies werden genutzt, um Anzeigen zu messen und zu verbessern.</p>",
+              required: false,
+              onAccept: function() { gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'}); dataLayer.push({event:'consent_accepted_advertising'}); },
+              onReject: function() { gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'}); } }
+        ],
+        text: {
+            banner: {
+                description: "<p>Ich nutze Cookies, um die Website zu verbessern und Zugriffe auszuwerten. <a href=\"/privacy\">Datenschutz.</a></p>",
+                acceptAllButtonText: "Alle akzeptieren",
+                rejectNonEssentialButtonText: "Nur notwendige",
+                preferencesButtonText: "Einstellungen"
+            },
+            preferences: { title: "Cookie-Einstellungen", description: "<p>Du entscheidest, welche Cookies du zulässt. Deine Auswahl gilt für die ganze Website und lässt sich jederzeit ändern.</p>" }
+        },
+        position: { banner: "center" }
+    });
+    
+});</script>
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Service","name":"Website erstellen lassen","serviceType":"Website-Erstellung mit Google-Unternehmensprofil","description":"Website + Google-Unternehmensprofil zum Festpreis. Ohne laufende Kosten, ohne Cookie-Banner – gefunden bei Google, Maps und in der KI-Suche.","url":"https://www.click-capybara.com/website-erstellen-lassen","provider":{"@id":"https://www.click-capybara.com/#org"},"areaServed":{"@type":"City","name":"Düsseldorf"},"availableLanguage":["de","en"],"offers":[{"@type":"Offer","name":"Website-Paket „Gefunden werden“: Onepager mit Google-Unternehmensprofil","url":"https://www.click-capybara.com/onepager-erstellen-lassen","priceCurrency":"EUR","priceValidUntil":"2027-03-01","price":"550","priceSpecification":{"@type":"PriceSpecification","price":550,"priceCurrency":"EUR","valueAddedTaxIncluded":false},"seller":{"@id":"https://www.click-capybara.com/#org"}},{"@type":"Offer","name":"Website-Paket „Anfragen bekommen“: Website mit Unterseiten und Google-Unternehmensprofil","url":"https://www.click-capybara.com/website-erstellen-lassen","priceCurrency":"EUR","priceValidUntil":"2027-03-01","price":"1150","priceSpecification":{"@type":"PriceSpecification","price":1150,"priceCurrency":"EUR","valueAddedTaxIncluded":false},"seller":{"@id":"https://www.click-capybara.com/#org"}},{"@type":"Offer","name":"Website-Paket „Online verkaufen“: Shopify-Shop","url":"https://www.click-capybara.com/shopify-shop-erstellen-lassen","priceCurrency":"EUR","priceValidUntil":"2027-03-01","priceSpecification":{"@type":"PriceSpecification","minPrice":1950,"priceCurrency":"EUR","valueAddedTaxIncluded":false},"seller":{"@id":"https://www.click-capybara.com/#org"}}]}
+    </script>
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://www.click-capybara.com/"},{"@type":"ListItem","position":2,"name":"Website erstellen lassen","item":"https://www.click-capybara.com/website-erstellen-lassen"}]}
+    </script>
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was kostet es, eine Website erstellen zu lassen?","acceptedAnswer":{"@type":"Answer","text":"Bei mir zwischen 550 € für einen Onepager und 1.150 € für eine Website mit Unterseiten, jeweils zum Festpreis. Ein Shopify-Shop startet ab 1.950 €. Bei Agenturen liegen Websites oft deutlich höher, Baukasten-Seiten sind anfangs günstiger, kosten aber jeden Monat."}},{"@type":"Question","name":"Was kostet eine Website monatlich?","acceptedAnswer":{"@type":"Answer","text":"Bei meinen Paketen nur die Domain, ab ca. 2 € im Monat. Hosting kostet nichts, und es gibt kein Abo. Nur beim Shopify-Shop kommt das Shopify-Abo dazu."}},{"@type":"Question","name":"Was ist ein Onepager?","acceptedAnswer":{"@type":"Answer","text":"Ein Onepager ist eine Website mit nur einer Seite – eine digitale Visitenkarte mit Öffnungszeiten, Anfahrt, Leistungen und Kontakt. Ideal für Läden mit Laufkundschaft."}},{"@type":"Question","name":"Brauche ich ein Kontaktformular?","acceptedAnswer":{"@type":"Answer","text":"Nicht unbedingt. Wenn deine Kunden eher anrufen oder vorbeikommen, reichen Telefon, Route und E-Mail per Klick. Wer Anfragen sammeln will, nimmt Paket 2 oder das Formular als Add-on."}},{"@type":"Question","name":"Warum braucht meine Website keinen Cookie-Banner?","acceptedAnswer":{"@type":"Answer","text":"Weil sie nichts trackt, was eine Einwilligung braucht: keine Analyse-Tools, keine eingebetteten Karten oder Videos von Drittanbietern, Schriften lokal. Erst wenn du Tracking für Werbung willst, kommt ein Banner dazu."}},{"@type":"Question","name":"Was ist das Google-Unternehmensprofil?","acceptedAnswer":{"@type":"Answer","text":"Das Google-Unternehmensprofil (früher Google My Business) ist dein Eintrag auf Google Maps und in der Google-Suche. Dort sehen Kunden Öffnungszeiten, Bewertungen und Fotos – für lokale Geschäfte oft wichtiger als die Website."}},{"@type":"Question","name":"Was ist GEO bzw. Sichtbarkeit in der KI-Suche?","acceptedAnswer":{"@type":"Answer","text":"GEO (Generative Engine Optimization) sorgt dafür, dass KI-Assistenten wie ChatGPT oder die Google-KI dein Geschäft kennen und empfehlen. Dafür braucht die Website klare Texte und strukturierte Daten – beides ist in jedem Paket enthalten."}},{"@type":"Question","name":"Garantierst du Platz 1 bei Google?","acceptedAnswer":{"@type":"Answer","text":"Nein, das kann niemand seriös versprechen. Ich sorge dafür, dass deine Seite technisch sauber ist und Google sie gut versteht."}},{"@type":"Question","name":"Gehört mir die Website?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du bekommst die Website komplett und kannst sie zu jedem Anbieter mitnehmen. Es gibt kein Abo, das du kündigen musst."}},{"@type":"Question","name":"Wie lange dauert es?","acceptedAnswer":{"@type":"Answer","text":"Eine kleine Seite kann in etwa einer Woche fertig sein. Mein letztes Projekt ging nach zehn Tagen live – ein Beispiel, kein Versprechen."}},{"@type":"Question","name":"Was brauchst du von mir?","acceptedAnswer":{"@type":"Answer","text":"Fotos, dein Logo und eine grobe Idee, was auf der Seite stehen soll. Den Rest klären wir im ersten Gespräch."}},{"@type":"Question","name":"Kann ich später selbst etwas ändern?","acceptedAnswer":{"@type":"Answer","text":"Ja, auf drei Wegen. Kleine Änderungen wie Öffnungszeiten oder Texte machst du selbst über GitHub, mit einer Schritt-für-Schritt-Anleitung von mir und ohne Programmierkenntnisse. Bequemer geht es mit dem Add-on „Selbst pflegen mit KI“. Oder ich übernehme Änderungen zum Stundensatz."}},{"@type":"Question","name":"Machst du auch Websites für Handwerker oder Arztpraxen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Paket 2 ist genau dafür gedacht: eine Unterseite pro Leistung, Anfragen per Formular oder Online-Terminbuchung."}}]}
+    </script>
+</head>
+<body>
+<div style="background: #12110d; color: #f4f0e6; font-family: 'Space Grotesk', system-ui, sans-serif; overflow: hidden">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WK2WCGQH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+    <a class="site-logo" href="/" aria-label="Click-Capybara, zur Startseite">
+        <img src="/assets/clickcapybara_outline_bold.svg" width="36" height="36" alt="">
+        <span>Click-Capybara</span><span class="caret" aria-hidden="true"></span>
+    </a>
+    <div class="hdr-tools">
+        <span class="lang"><a id="lang-de" href="https://www.click-capybara.com/website-erstellen-lassen" hreflang="de" class="font-bold text-ink-900">DE</a><span aria-hidden="true">/</span><a id="lang-en" href="https://www.click-capybara.com/en/local-hero-kit" hreflang="en" class="font-medium text-gray-400">EN</a></span>
+        <a class="btn-cta hdr-cta" href="#contact">Kostenlos einschätzen lassen</a>
+        <button class="x-burger" id="nav-toggle" type="button" aria-label="Menü öffnen oder schließen" aria-expanded="false" aria-controls="site-nav">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+        </button>
+    </div>
+    <nav id="site-nav" class="x-nav" aria-label="Hauptnavigation">
+        <a class="nl" href="/google-ads">Google Ads</a>
+        <a class="nl" href="/website-erstellen-lassen" aria-current="page">Website</a>
+        <a class="nl" href="/automatisierung">Automatisierung</a>
+        <a class="nl" href="/tools">Tools &amp; Scripts</a>
+        <a class="nl" href="/preise">Preise</a>
+        <a class="btn-cta nav-cta" href="#contact">Kostenlos einschätzen lassen</a>
+    </nav>
+</header>
+
+<main id="main">
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 64px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
+<h1 class="p-up" style="margin: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font: 400 15px/1.5 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Website erstellen lassen in Düsseldorf</span>
+<span style="font: 700 clamp(44px, 6vw, 88px)/0.98 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.04em">Zeit für eine Website, die man <span class="p-mark">findet.</span></span>
+</h1>
+<p class="p-up" style="animation-delay: .15s; margin: 0; max-width: 540px; font-size: 19px; line-height: 1.55; color: #d6d1c4">Website, Google-Unternehmensprofil und Sichtbarkeit in der KI-Suche – zum Festpreis, ohne Abo und mit einem Ansprechpartner vom ersten Gespräch bis zum Go-live.</p>
+<div class="p-up" style="animation-delay: .3s; display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<a class="p-cta" href="#contact" style="display: inline-block; background: #fcba01; color: #12110d; padding: 17px 28px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none">Kostenlos einschätzen lassen</a>
+<a href="#pakete" style="font-weight: 500; font-size: 16px; padding: 12px 0">Pakete ansehen <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<div class="p-up" style="animation-delay: .25s; display: flex; flex-direction: column; border-bottom: 1px solid #4a4538">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 18px 0; border-top: 1px solid #4a4538"><span style="font: 400 14px 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Festpreis</span><span style="font: 700 22px 'Space Grotesk', system-ui, sans-serif; text-align: right">ab 550 €</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 18px 0; border-top: 1px solid #4a4538"><span style="font: 400 14px 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Laufend</span><span style="font: 700 22px 'Space Grotesk', system-ui, sans-serif; text-align: right">nur die Domain</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 18px 0; border-top: 1px solid #4a4538"><span style="font: 400 14px 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Cookie-Banner</span><span style="font: 700 22px 'Space Grotesk', system-ui, sans-serif; text-align: right">nicht nötig</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 18px 0; border-top: 1px solid #4a4538"><span style="font: 400 14px 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Gefunden</span><span style="font: 700 22px 'Space Grotesk', system-ui, sans-serif; text-align: right">Google, Maps &amp; KI-Suche</span></div>
+</div>
+</section>
+<div aria-hidden="true" style="background: #fcba01; color: #12110d; overflow: hidden; padding: 18px 0">
+<div class="p-track" style="display: flex; width: max-content; font: 700 26px 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em; white-space: nowrap">
+<span style="padding-right: 48px">Festpreis &nbsp;/&nbsp; Google-Unternehmensprofil &nbsp;/&nbsp; KI-Suche &nbsp;/&nbsp; Kein Abo &nbsp;/&nbsp; Kein Cookie-Banner &nbsp;/</span>
+<span style="padding-right: 48px">Festpreis &nbsp;/&nbsp; Google-Unternehmensprofil &nbsp;/&nbsp; KI-Suche &nbsp;/&nbsp; Kein Abo &nbsp;/&nbsp; Kein Cookie-Banner &nbsp;/</span>
+</div>
+</div>
+<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">Was passt zu dir?</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Drei Ziele, drei Pakete. Such dir aus, was du willst – der Rest ergibt sich.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+<a class="p-row" href="/onepager-erstellen-lassen" style="display: flex; flex-direction: column; gap: 14px; padding: 28px 0 24px; border-top: 2px solid #f4f0e6; text-decoration: none; color: inherit">
+<h3 style="margin: 0; font: 700 28px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Gefunden werden</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Für Läden mit Laufkundschaft: Kunden finden dich bei Google und auf Maps, rufen an oder kommen vorbei. Ohne Formular, ohne Anfragen, die du verwalten musst.</p>
+<span style="margin-top: auto; font-weight: 500; color: #fcba01">Zum Onepager <span aria-hidden="true">→</span></span>
+</a>
+<a class="p-row" href="#anfragen" style="display: flex; flex-direction: column; gap: 14px; padding: 28px 0 24px; border-top: 2px solid #f4f0e6; text-decoration: none; color: inherit">
+<h3 style="margin: 0; font: 700 28px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Anfragen bekommen</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Für Handwerk, Praxen und Dienstleister: Kunden finden deine Leistungen und schicken dir Anfragen oder buchen Termine direkt online.</p>
+<span style="margin-top: auto; font-weight: 500; color: #fcba01">Paket ansehen <span aria-hidden="true">→</span></span>
+</a>
+<a class="p-row" href="/shopify-shop-erstellen-lassen" style="display: flex; flex-direction: column; gap: 14px; padding: 28px 0 24px; border-top: 2px solid #f4f0e6; text-decoration: none; color: inherit">
+<h3 style="margin: 0; font: 700 28px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Online verkaufen</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Für alle, die Produkte verkaufen wollen: ein Shopify-Shop, eingerichtet vom Freelancer statt von der Agentur.</p>
+<span style="margin-top: auto; font-weight: 500; color: #fcba01">Zum Shopify-Shop <span aria-hidden="true">→</span></span>
+</a>
+</div>
+</section>
+<section id="pakete" style="max-width: 1200px; margin: 0 auto; padding: 0px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">Pakete zum Festpreis</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Du zahlst einmal, und die Website gehört dir. Danach kostet sie nur noch die Domain, ab ca. 2 € im Monat.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border: 1px solid #4a4538; border-radius: 28px; box-sizing: border-box">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">Paket 01</span>
+<h3 style="margin: 0; font: 700 32px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Gefunden werden</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Ein Onepager mit allem, was Laufkundschaft braucht, dazu dein Google-Unternehmensprofil (früher Google My Business). Kein Formular, keine Kundendaten in deinem Postfach.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-top: 1px solid #4a4538; border-bottom: 1px solid #4a4538">
+<span style="font: 700 36px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">550 €</span>
+<span style="font: 400 13px/1.5 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">einmalig · laufend nur die Domain</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Onepager – deine digitale Visitenkarte</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google-Unternehmensprofil eingerichtet und optimiert</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Anrufen, Route und E-Mail per Klick</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Ohne Cookie-Banner</span></div>
+</div>
+<a href="/onepager-erstellen-lassen" style="display: inline-block; border: 2px solid #f4f0e6; color: #f4f0e6; padding: 15px 26px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; margin-top: auto; align-self: flex-start">Mehr zum Onepager</a>
+</div>
+<div id="anfragen" style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border: 3px solid #fcba01; border-radius: 28px; box-sizing: border-box">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">Paket 02</span>
+<h3 style="margin: 0; font: 700 32px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Anfragen bekommen</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Jede Leistung bekommt eine eigene Unterseite, damit sie einzeln bei Google gefunden wird. Kunden schicken dir Anfragen per Formular oder buchen direkt einen Termin.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-top: 1px solid #4a4538; border-bottom: 1px solid #4a4538">
+<span style="font: 700 36px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">1.150 €</span>
+<span style="font: 400 13px/1.5 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">statt 1.500 € · Angebot bis 01.03.2027</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Website mit eigener Unterseite pro Leistung</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google-Unternehmensprofil inklusive Bewertungsstrategie</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Kontaktformular und Buchung oder Öffnungszeiten</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Vorbereitet für Google Ads</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Ohne Cookie-Banner</span></div>
+</div>
+<a class="p-cta" href="#contact" style="display: inline-block; background: #fcba01; color: #12110d; padding: 17px 28px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; margin-top: auto; align-self: flex-start">Jetzt anfragen</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border: 1px solid #4a4538; border-radius: 28px; box-sizing: border-box">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">Paket 03</span>
+<h3 style="margin: 0; font: 700 32px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Online verkaufen</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Dein eigener Shopify-Shop mit Zahlung, Versand und Rechtstexten. Eingerichtet von einem Freelancer, der auch Google Ads und Automatisierung kann.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-top: 1px solid #4a4538; border-bottom: 1px solid #4a4538">
+<span style="font: 700 36px/1.1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">ab 1.950 €</span>
+<span style="font: 400 13px/1.5 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">einmalig · dazu das Shopify-Abo</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Shopify-Shop in deinem Look</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Zahlung, Versand und Rechtstexte eingebunden</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google-Unternehmensprofil eingerichtet</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5" style="flex: none"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Cookie-Banner von Shopify inklusive</span></div>
+</div>
+<a href="/shopify-shop-erstellen-lassen" style="display: inline-block; border: 2px solid #f4f0e6; color: #f4f0e6; padding: 15px 26px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; margin-top: auto; align-self: flex-start">Zum Shopify-Shop</a>
+</div>
+</div>
+<h3 style="margin: 64px 0 8px; font: 700 clamp(24px, 2.8vw, 34px)/1.12 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Dazu buchbar</h3>
+<p style="margin: 0 0 24px; max-width: 620px; font-size: 16px; line-height: 1.55; color: #d6d1c4">Für Gefunden werden und Anfragen bekommen.</p>
+<div class="db-rows" style="border-bottom: 1px solid #4a4538">
+<div class="db-row"><span class="db-rl">Kontaktformular<span class="ts-s">Für Gefunden werden: Kunden schicken dir Anfragen direkt über die Seite.</span></span><span class="db-rv">249 €</span></div>
+<div class="db-row"><span class="db-rl">Selbst pflegen mit KI<span class="ts-s">Öffnungszeiten, Texte oder Bilder ändern, ohne Baukasten-Abo: Du sagst einer KI, was sich ändern soll, prüfst die Vorschau und gibst frei. Rechtstexte und Technik bleiben geschützt, jede Änderung lässt sich zurückdrehen. Inklusive Einrichtung, Einweisung und 30 Tage Rückfragen. Das KI-Abo zahlst du direkt beim Anbieter.</span></span><span class="db-rv">349 €</span></div>
+<div class="db-row"><span class="db-rl">Google Ads Betreuung<span class="ts-s">Wenn es schneller gehen soll, als die Website von allein bringt.</span></span><span class="db-rv">ab 395 € im Monat</span></div>
+<div class="db-row"><span class="db-rl">Änderungen nach dem Go-live<span class="ts-s">Wenn du sie nicht selbst machen willst.</span></span><span class="db-rv">zum Stundensatz</span></div>
+</div>
+<p style="margin: 20px 0 0; max-width: 760px; font: 400 14px/1.6 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Alle Preise zzgl. gesetzlicher Umsatzsteuer, soweit sie anfällt.</p>
+<a href="/preise#local-hero-kit" style="display: inline-block; margin-top: 8px; font-weight: 500; font-size: 16px; color: #fcba01; padding: 12px 0">Alle Preise ansehen →</a>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">In jedem Paket enthalten</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Egal, welches Paket du nimmst – diese Grundlage ist immer dabei.</p>
+</div>
+<div style="border-top: 2px solid #f4f0e6; display: flex; flex-direction: column">
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Festpreis</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Du weißt vorher, was es kostet. Keine Stundenabrechnung, keine Überraschung.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Gehört dir</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Die Website liegt bei dir und lässt sich zu jedem Anbieter mitnehmen. Kein Abo, das du kündigen musst.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Schnell</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Keine Baukasten-Skripte, kein System, das Updates braucht. Die Seite lädt nur, was sie wirklich braucht.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Ohne Cookie-Banner</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Kein Tracking ohne Grund, also auch kein Banner, der Besucher nervt.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Gefunden bei Google, Maps und in der KI-Suche</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Strukturierte Daten und Texte, die Suchmaschinen und KI-Assistenten verstehen und zitieren können.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Rechtstexte inklusive</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Impressum, Datenschutzerklärung und – falls nötig – Cookie-Hinweis. Eine Prüfung durch Fachleute empfehle ich trotzdem.</p>
+</div>
+<div class="p-row" style="display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 24px 0; border-bottom: 1px solid #4a4538">
+<h3 style="flex: 1 1 260px; margin: 0; font: 700 22px/1.25 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.01em">Feste Abstimmungstermine</h3>
+<p style="flex: 2 1 380px; margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Deine Wünsche fließen an festen Terminen ein, damit alles rechtzeitig umgesetzt wird.</p>
+</div>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">Baukasten oder bauen lassen?</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Ein Baukasten ist günstig im ersten Monat und teuer über die Jahre. Eine gebaute Website kostet einmal und danach nur die Domain.</p>
+</div>
+<div class="vs-score"><span class="vs-score-k"><b>5</b> Vorteile für die gebaute Website</span><span class="vs-score-b"><b>1</b> für den Baukasten</span></div>
+<div class="vs">
+<div class="vs-row vs-head"><span class="vs-l"></span><span class="vs-c">Baukasten</span><span class="vs-c vs-k">Click-Capybara</span></div>
+<div class="vs-row"><span class="vs-l">Wer baut die Seite?</span><span class="vs-c"><span class="vs-tag">Baukasten</span><span class="vs-t"><span>Du, in deiner Freizeit</span></span></span><span class="vs-c vs-k vs-on"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Ich, nach einem kurzen Gespräch</span></span></span></div>
+<div class="vs-row"><span class="vs-l">Kosten ab dem zweiten Jahr</span><span class="vs-c"><span class="vs-tag">Baukasten</span><span class="vs-t"><span>ca. 12–40 € im Monat (ca. 140–480 € im Jahr)</span></span></span><span class="vs-c vs-k vs-on"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>nur Domain, ab ca. 24 € im Jahr</span></span></span></div>
+<div class="vs-row"><span class="vs-l">Wem gehört die Seite?</span><span class="vs-c"><span class="vs-tag">Baukasten</span><span class="vs-t"><span>Gemietet. Ein Umzug heißt meist: neu bauen</span></span></span><span class="vs-c vs-k vs-on"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Dir. Sie lässt sich zu jedem Anbieter mitnehmen</span></span></span></div>
+<div class="vs-row"><span class="vs-l">Cookie-Banner</span><span class="vs-c"><span class="vs-tag">Baukasten</span><span class="vs-t"><span>Meist nötig, wegen der Skripte des Anbieters</span></span></span><span class="vs-c vs-k vs-on"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Nicht nötig</span></span></span></div>
+<div class="vs-row"><span class="vs-l">Google-Unternehmensprofil</span><span class="vs-c"><span class="vs-tag">Baukasten</span><span class="vs-t"><span>Richtest du selbst ein</span></span></span><span class="vs-c vs-k vs-on"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Eingerichtet und optimiert</span></span></span></div>
+<div class="vs-row"><span class="vs-l">Später selbst etwas ändern</span><span class="vs-c vs-on"><span class="vs-tag">Baukasten</span><span class="vs-t"><svg class="vs-chk" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#fcba01"></circle><path d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="#12110d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Per Klick im Editor</span></span></span><span class="vs-c vs-k"><span class="vs-tag">Click-Capybara</span><span class="vs-t"><span>Selbst über GitHub (mit Anleitung), per KI-Add-on oder durch mich</span></span></span></div>
+</div>
+<p style="margin: 20px 0 0; max-width: 760px; font: 400 14px/1.6 'JetBrains Mono', ui-monospace, monospace; color: #a8a293">Typische Tarife für eine werbefreie Firmenwebsite mit eigener Domain, inkl. MwSt. bei Jahresabrechnung: Wix ca. 17–40 €, IONOS MyWebsite ca. 12–30 € (im ersten Jahr oft Aktionspreis), Jimdo ca. 12–29 €. Stand: Dezember 2026, Preise der Anbieter können sich ändern.</p>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">So läuft’s ab</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Drei Schritte bis zur fertigen Seite.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #fcba01; padding-top: 22px">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">01</span>
+<h3 style="margin: 0; font: 700 26px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Kurzes Gespräch</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Wir klären, was du brauchst – und was nicht. Danach weißt du, welches Paket passt und was es kostet.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #fcba01; padding-top: 22px">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">02</span>
+<h3 style="margin: 0; font: 700 26px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Bauen mit festen Terminen</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Ich baue, du bekommst feste Termine, an denen deine Wünsche einfließen. So bleibt alles im Zeitplan.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #fcba01; padding-top: 22px">
+<span style="font: 500 14px 'JetBrains Mono', ui-monospace, monospace; color: #fcba01">03</span>
+<h3 style="margin: 0; font: 700 26px/1.15 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.02em">Go-live</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #d6d1c4">Website online, Google-Profil live, Anfragen gehen direkt an dich.</p>
+</div>
+</div>
+</section>
+<section id="faq" style="max-width: 1200px; margin: 0 auto; padding: 0px 32px 104px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
+<h2 style="margin: 0; max-width: 720px; font: 700 clamp(32px, 4vw, 54px)/1.05 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em">Website erstellen lassen: häufige Fragen</h2>
+<p style="margin: 0; max-width: 340px; font-size: 16px; line-height: 1.5; color: #d6d1c4">Für alle, die sonst nichts mit Websites zu tun haben.</p>
+</div>
+<div class="db-faqs">
+<details class="db-faq"><summary>Was kostet es, eine Website erstellen zu lassen?</summary><p>Bei mir zwischen 550 € für einen Onepager und 1.150 € für eine Website mit Unterseiten, jeweils zum Festpreis. Ein Shopify-Shop startet ab 1.950 €. Bei Agenturen liegen Websites oft deutlich höher, Baukasten-Seiten sind anfangs günstiger, kosten aber jeden Monat.</p></details>
+<details class="db-faq"><summary>Was kostet eine Website monatlich?</summary><p>Bei meinen Paketen nur die Domain, ab ca. 2 € im Monat. Hosting kostet nichts, und es gibt kein Abo. Nur beim Shopify-Shop kommt das Shopify-Abo dazu.</p></details>
+<details class="db-faq"><summary>Was ist ein Onepager?</summary><p>Ein Onepager ist eine Website mit nur einer Seite – eine digitale Visitenkarte mit Öffnungszeiten, Anfahrt, Leistungen und Kontakt. Ideal für Läden mit Laufkundschaft.</p></details>
+<details class="db-faq"><summary>Brauche ich ein Kontaktformular?</summary><p>Nicht unbedingt. Wenn deine Kunden eher anrufen oder vorbeikommen, reichen Telefon, Route und E-Mail per Klick. Wer Anfragen sammeln will, nimmt Paket 2 oder das Formular als Add-on.</p></details>
+<details class="db-faq"><summary>Warum braucht meine Website keinen Cookie-Banner?</summary><p>Weil sie nichts trackt, was eine Einwilligung braucht: keine Analyse-Tools, keine eingebetteten Karten oder Videos von Drittanbietern, Schriften lokal. Erst wenn du Tracking für Werbung willst, kommt ein Banner dazu.</p></details>
+<details class="db-faq"><summary>Was ist das Google-Unternehmensprofil?</summary><p>Das Google-Unternehmensprofil (früher Google My Business) ist dein Eintrag auf Google Maps und in der Google-Suche. Dort sehen Kunden Öffnungszeiten, Bewertungen und Fotos – für lokale Geschäfte oft wichtiger als die Website.</p></details>
+<details class="db-faq"><summary>Was ist GEO bzw. Sichtbarkeit in der KI-Suche?</summary><p>GEO (Generative Engine Optimization) sorgt dafür, dass KI-Assistenten wie ChatGPT oder die Google-KI dein Geschäft kennen und empfehlen. Dafür braucht die Website klare Texte und strukturierte Daten – beides ist in jedem Paket enthalten.</p></details>
+<details class="db-faq"><summary>Garantierst du Platz 1 bei Google?</summary><p>Nein, das kann niemand seriös versprechen. Ich sorge dafür, dass deine Seite technisch sauber ist und Google sie gut versteht.</p></details>
+<details class="db-faq"><summary>Gehört mir die Website?</summary><p>Ja. Du bekommst die Website komplett und kannst sie zu jedem Anbieter mitnehmen. Es gibt kein Abo, das du kündigen musst.</p></details>
+<details class="db-faq"><summary>Wie lange dauert es?</summary><p>Eine kleine Seite kann in etwa einer Woche fertig sein. Mein letztes Projekt ging nach zehn Tagen live – ein Beispiel, kein Versprechen.</p></details>
+<details class="db-faq"><summary>Was brauchst du von mir?</summary><p>Fotos, dein Logo und eine grobe Idee, was auf der Seite stehen soll. Den Rest klären wir im ersten Gespräch.</p></details>
+<details class="db-faq"><summary>Kann ich später selbst etwas ändern?</summary><p>Ja, auf drei Wegen. Kleine Änderungen wie Öffnungszeiten oder Texte machst du selbst über GitHub, mit einer Schritt-für-Schritt-Anleitung von mir und ohne Programmierkenntnisse. Bequemer geht es mit dem Add-on „Selbst pflegen mit KI“. Oder ich übernehme Änderungen zum Stundensatz.</p></details>
+<details class="db-faq"><summary>Machst du auch Websites für Handwerker oder Arztpraxen?</summary><p>Ja. Paket 2 ist genau dafür gedacht: eine Unterseite pro Leistung, Anfragen per Formular oder Online-Terminbuchung.</p></details>
+</div>
+</section>
+<section id="contact" class="contact">
+    <div class="contact-inner">
+        <div class="contact-copy">
+            <h2>Unsicher, welches Paket passt?</h2>
+            <p class="contact-lead">Schick mir deine aktuelle Website oder deinen Google-Eintrag. Du bekommst eine ehrliche zweite Meinung.</p>
+            <ul class="contact-checks">
+                <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Antwort von Max persönlich</span></li>
+                <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Einschätzung statt Verkaufspräsentation</span></li>
+                <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Antwort innerhalb von 2 Werktagen</span></li>
+            </ul>
+            <div class="contact-direct">
+                <span>Oder direkt schreiben:</span>
+                <a href="mailto:hello@click-capybara.com">hello@click-capybara.com</a>
+                <span class="contact-note">Kein Spam. Keine unerwünschten Anrufe. Nur eine Antwort von mir, Max.</span>
+            </div>
+        </div>
+        <div class="contact-card">
+            <form id="contact-form" data-source="Website (DE)">
+                <!-- spam trap: real visitors never see or fill this field -->
+                <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+                    <label for="cf-contact_url">Dieses Feld bitte leer lassen</label>
+                    <input type="text" name="contact_url" id="cf-contact_url" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" required="" placeholder="Dein Name" autocomplete="name"></div>
+                <div class="field"><label for="cf-email">E-Mail</label><input id="cf-email" name="email" type="email" required="" placeholder="du@firma.de" autocomplete="email"></div>
+                <div class="field"><label for="cf-service">Wobei kann ich helfen?</label>
+                    <select id="cf-service" name="service">
+                        <option>Google Ads</option>
+                        <option selected="">Website</option>
+                        <option>Shop</option>
+                        <option>Automatisierung</option>
+                        <option>Ehrliche zweite Meinung</option>
+                        <option>Allgemeine Frage</option>
+                    </select>
+                </div>
+                <div class="field"><label for="cf-website">Website / Google Ads Account (optional)</label><input id="cf-website" name="website" type="text" placeholder="www.deineseite.de"></div>
+                <div class="field"><label for="cf-challenge">Sonst noch etwas? (optional)</label><textarea id="cf-challenge" name="challenge" rows="3" placeholder="z. B. zu hohe Kosten pro Anfrage, unklare Reports"></textarea></div>
+                <button type="submit" class="btn-cta btn-block">Nachricht senden</button>
+                <p class="form-note">Kostenlos und unverbindlich. Deine Angaben nutze ich nur, um dir zu antworten. <a href="/privacy">Datenschutz</a></p>
+            </form>
+            <div id="form-success" role="status">
+                <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7ddc9f" stroke-width="2.5"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+                <h3>Nachricht erhalten.</h3>
+                <p>Du hörst innerhalb von 2 Werktagen von mir, direkt von Max.</p>
+                <a href="/nonogrid">Bis ich antworte: eine Runde Nonogrid spielen →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+<footer class="site-footer">
+    <div class="site-footer-brand"><img src="/assets/clickcapybara_outline_bold.svg" width="22" height="22" alt="">Click-Capybara</div>
+    <nav class="site-footer-links" aria-label="Footer">
+        <a href="/preise">Preise</a>
+        <a href="/onepager-erstellen-lassen">Onepager</a>
+        <a href="/shopify-shop-erstellen-lassen">Shopify-Shop</a>
+        <a href="/google-ads-kosten">Google Ads Kosten</a>
+        <a href="/fallbeispiel-onlineshop">Fallbeispiel</a>
+        <a href="/tools">Tools &amp; Scripts</a>
+    </nav>
+    <div class="site-footer-legal">
+        <a href="/privacy">Datenschutz</a>
+        <a href="/impressum">Impressum</a>
+        <button type="button" class="site-footer-cc" onclick="var i=document.getElementById('silktide-cookie-icon');if(i)i.click()">Cookie-Einstellungen</button>
+        <a class="site-footer-li" href="https://www.linkedin.com/in/click-capybara/" target="_blank" rel="noopener me" aria-label="Click-Capybara auf LinkedIn"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>LinkedIn</a>
+    </div>
+    <p class="site-footer-copy">© 2026 · Google Ads, Websites und Automatisierung aus Düsseldorf</p>
+</footer>
+<script src="/js/site.js?v=604e508e25" defer=""></script>
+
+
+</div>
+
+
+    <script>
+    (function () {
+      var target = document.querySelector('#contact');
+      if (!target) return;
+      var loaded = false;
+      function loadForm() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.src = '/js/contact-form.js?v=6041334a74';
+        document.body.appendChild(s);
+      }
+      new IntersectionObserver(function (entries, obs) {
+        if (entries[0].isIntersecting) { loadForm(); obs.disconnect(); }
+      }, { rootMargin: '400px' }).observe(target);
+    })();
+    </script></body></html>

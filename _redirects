@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects
+# The German Local Hero Kit page is now the website hub; the English page /en/local-hero-kit stays.
+/local-hero-kit       /website-erstellen-lassen  301
+/local-hero-kit.html  /website-erstellen-lassen  301

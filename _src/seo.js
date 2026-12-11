@@ -22,12 +22,22 @@ const SEO = {
     de: { title: 'Website erstellen lassen: sichtbar bei Google & KI-Suche', desc: 'Website mit Google-Unternehmensprofil für Betriebe in Düsseldorf. Kleine Seiten in einer Woche online, ohne Abo. 1.150 € einmalig.' },
     en: { title: 'Get a Website Built: Visible on Google & in AI Search', desc: 'Website with Google Business Profile for local businesses. Small sites online within a week, no subscription. €1,150 one-off.' },
   },
+  // Website pages: German only for now (the English Local Hero Kit page stands in for them)
+  'website-erstellen-lassen.html': {
+    de: { title: 'Website erstellen lassen in Düsseldorf · Festpreis ab 550 €', desc: 'Website + Google-Unternehmensprofil zum Festpreis. Ohne laufende Kosten, ohne Cookie-Banner – gefunden bei Google, Maps und in der KI-Suche.' },
+  },
+  'onepager-erstellen-lassen.html': {
+    de: { title: 'Günstige Website erstellen lassen · Onepager für 550 €', desc: 'Onepager + Google-Unternehmensprofil zum Festpreis von 550 €. Ohne laufende Kosten, ohne Cookie-Banner – ideal für Läden mit Laufkundschaft.' },
+  },
+  'shopify-shop-erstellen-lassen.html': {
+    de: { title: 'Shopify-Shop erstellen lassen · Freelancer ab 1.950 €', desc: 'Dein Shopify-Shop vom Freelancer statt von der Agentur: eingerichtet, rechtssicher eingebunden, bereit für Google Ads. Festpreis ab 1.950 €.' },
+  },
   'automatisierung.html': {
     de: { title: 'Marketing automatisieren mit n8n, Shopify & KI: ab 490 €', desc: 'Anfragen, Leads und Bewertungen, die von selbst laufen. Mit n8n, Shopify und KI, lokal oder Cloud. Ein Ablauf ab 490 €.' },
     en: { title: 'Automate Marketing with n8n, Shopify & AI: from €490', desc: 'Enquiries, leads and reviews that run on their own. With n8n, Shopify and AI, local or cloud. One workflow from €490.' },
   },
   'preise.html': {
-    de: { title: 'Preise: Google Ads Betreuung, Website & Automatisierung', desc: 'Google Ads ab 395 € im Monat, Website 1.150 € einmalig, Automatisierung ab 490 €. Alle Preise offen, ohne Anfrage.' },
+    de: { title: 'Preise: Google Ads Betreuung, Website & Automatisierung', desc: 'Google Ads ab 395 € im Monat, Website ab 550 € einmalig, Automatisierung ab 490 €. Alle Preise offen, ohne Anfrage.' },
     en: { title: 'Pricing: Google Ads Management, Websites & Automation', desc: 'Google Ads from €395 a month, website €1,150 one-off, automation from €490. All prices public, no request needed.' },
   },
   'fallbeispiel-onlineshop.html': {
@@ -50,6 +60,9 @@ const CRUMBS = {
   'google-ads-kosten.html': { de: [['Google Ads', 'google-ads.html'], ['Google Ads Kosten', 'google-ads-kosten.html']], en: [['Google Ads', 'google-ads.html'], ['Google Ads cost', 'google-ads-kosten.html']] },
   'fallbeispiel-onlineshop.html': { de: [['Google Ads', 'google-ads.html'], ['Fallbeispiel Onlineshop', 'fallbeispiel-onlineshop.html']], en: [['Google Ads', 'google-ads.html'], ['Case study: online shop', 'fallbeispiel-onlineshop.html']] },
   'local-hero-kit.html': { de: [['Local Hero Kit', 'local-hero-kit.html']], en: [['Local Hero Kit', 'local-hero-kit.html']] },
+  'website-erstellen-lassen.html': { de: [['Website erstellen lassen', 'website-erstellen-lassen.html']] },
+  'onepager-erstellen-lassen.html': { de: [['Website erstellen lassen', 'website-erstellen-lassen.html'], ['Onepager', 'onepager-erstellen-lassen.html']] },
+  'shopify-shop-erstellen-lassen.html': { de: [['Website erstellen lassen', 'website-erstellen-lassen.html'], ['Shopify-Shop', 'shopify-shop-erstellen-lassen.html']] },
   'automatisierung.html': { de: [['Automatisierung', 'automatisierung.html']], en: [['Automation', 'automatisierung.html']] },
   'preise.html': { de: [['Preise', 'preise.html']], en: [['Pricing', 'preise.html']] },
   'tools.html': { de: [['Tools & Scripts', 'tools.html']], en: [['Tools & Scripts', 'tools.html']] },
@@ -74,14 +87,20 @@ const offer = (name, p, url, opts = {}) => ({
 });
 
 function offers(lang, urlFor) {
-  const ga = urlFor('google-ads.html', lang), lhk = urlFor('local-hero-kit.html', lang), au = urlFor('automatisierung.html', lang);
+  const ga = urlFor('google-ads.html', lang), au = urlFor('automatisierung.html', lang);
+  // German website pages; on the English site the Local Hero Kit page stands in for all three
+  const web = (slug) => (lang === 'de' ? urlFor(slug, lang) : urlFor('local-hero-kit.html', lang));
   return {
     ga: [
       offer(de(lang, 'Google Ads Betreuung, Paket S (5 Stunden)', 'Google Ads management, Package S (5 hours)'), 395, ga, { monthly: true }),
       offer(de(lang, 'Google Ads Betreuung, Paket M (10 Stunden)', 'Google Ads management, Package M (10 hours)'), 790, ga, { monthly: true }),
       offer(de(lang, 'Google Ads Betreuung, Paket L (ab 12 Stunden)', 'Google Ads management, Package L (from 12 hours)'), 950, ga, { monthly: true, from: true }),
     ],
-    lhk: [offer('Local Hero Kit', 1150, lhk)],
+    web: [
+      offer(de(lang, 'Website-Paket „Gefunden werden“: Onepager mit Google-Unternehmensprofil', 'Website package “Get found”: one-page website with Google Business Profile'), 550, web('onepager-erstellen-lassen.html')),
+      offer(de(lang, 'Website-Paket „Anfragen bekommen“: Website mit Unterseiten und Google-Unternehmensprofil', 'Website package “Get enquiries”: website with subpages and Google Business Profile'), 1150, web('website-erstellen-lassen.html')),
+      offer(de(lang, 'Website-Paket „Online verkaufen“: Shopify-Shop', 'Website package “Sell online”: Shopify shop'), 1950, web('shopify-shop-erstellen-lassen.html'), { from: true }),
+    ],
     au: [offer(de(lang, 'Ein Automatisierungs-Ablauf, fertig übergeben', 'One automation workflow, handed over ready to use'), 490, au, { from: true })],
   };
 }
@@ -110,7 +129,7 @@ function schemas(page, lang, urlFor) {
             areaServed: { '@type': 'Country', name: 'DE' }, knowsLanguage: ['de', 'en'],
             founder: { '@id': PERSON },
             knowsAbout: ['Google Ads', 'Performance Max', 'Google Ads Scripts', de(lang, 'Website-Erstellung', 'Web design'), de(lang, 'Google-Unternehmensprofil', 'Google Business Profile'), de(lang, 'Marketing-Automatisierung', 'Marketing automation'), 'n8n', 'Shopify'],
-            hasOfferCatalog: { '@type': 'OfferCatalog', name: de(lang, 'Leistungen', 'Services'), itemListElement: [...o.ga, ...o.lhk, ...o.au] },
+            hasOfferCatalog: { '@type': 'OfferCatalog', name: de(lang, 'Leistungen', 'Services'), itemListElement: [...o.ga, ...o.web, ...o.au] },
           },
           {
             '@type': 'Person', '@id': PERSON, name: 'Max Müller', givenName: 'Max', familyName: 'Müller',
@@ -123,10 +142,23 @@ function schemas(page, lang, urlFor) {
       });
       break;
     case 'google-ads.html': out.push(service(de(lang, 'Google Ads Betreuung', 'Google Ads management'), de(lang, 'Google Ads Kampagnenmanagement', 'Google Ads campaign management'), o.ga)); break;
-    case 'local-hero-kit.html': out.push(service('Local Hero Kit', de(lang, 'Website-Erstellung mit Google-Unternehmensprofil', 'Website with Google Business Profile'), o.lhk)); break;
+    case 'local-hero-kit.html': out.push(service('Local Hero Kit', de(lang, 'Website-Erstellung mit Google-Unternehmensprofil', 'Website with Google Business Profile'), o.web)); break;
+    case 'website-erstellen-lassen.html': {
+      const svc = service('Website erstellen lassen', 'Website-Erstellung mit Google-Unternehmensprofil', o.web);
+      svc.areaServed = { '@type': 'City', name: 'Düsseldorf' };
+      out.push(svc);
+      break;
+    }
+    case 'onepager-erstellen-lassen.html': {
+      const svc = service('Onepager mit Google-Unternehmensprofil', 'Onepager-Erstellung', [o.web[0]]);
+      svc.areaServed = { '@type': 'City', name: 'Düsseldorf' };
+      out.push(svc);
+      break;
+    }
+    case 'shopify-shop-erstellen-lassen.html': out.push(service('Shopify-Shop erstellen lassen', 'Shopify-Shop-Einrichtung', [o.web[2]])); break;
     case 'automatisierung.html': out.push(service(de(lang, 'Marketing-Automatisierung', 'Marketing automation'), de(lang, 'Marketing-Automatisierung mit n8n, Shopify und KI', 'Marketing automation with n8n, Shopify and AI'), o.au)); break;
     case 'preise.html':
-      out.push({ '@context': 'https://schema.org', '@type': 'OfferCatalog', name: de(lang, 'Preise von Click-Capybara', 'Click-Capybara pricing'), url, itemListElement: [...o.ga, ...o.lhk, ...o.au] });
+      out.push({ '@context': 'https://schema.org', '@type': 'OfferCatalog', name: de(lang, 'Preise von Click-Capybara', 'Click-Capybara pricing'), url, itemListElement: [...o.ga, ...o.web, ...o.au] });
       break;
     case 'fallbeispiel-onlineshop.html':
       out.push({

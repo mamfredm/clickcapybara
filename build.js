@@ -80,7 +80,9 @@ const PAGES = [
     }),
   },
   {
+    // German version replaced by /website-erstellen-lassen (301 in _redirects); the English page stays until it is rebuilt
     tpl: 'local-hero-kit.html', slug: 'local-hero-kit.html', formSource: 'Local Hero Kit', v2: true,
+    only: 'en', alt: { de: 'website-erstellen-lassen.html' },
     seo: {
       de: {
         title: 'Website erstellen lassen Düsseldorf | Local Hero Kit — Click-Capybara',
@@ -103,6 +105,10 @@ const PAGES = [
       availableLanguage: ['de', 'en'],
     }),
   },
+  // Website pages (German only for now; texts and schema in _src/seo.js)
+  { tpl: 'website-erstellen-lassen.html', slug: 'website-erstellen-lassen.html', formSource: 'Website', v2: true, alt: { en: 'local-hero-kit.html' }, seo: {}, jsonld: null },
+  { tpl: 'onepager-erstellen-lassen.html', slug: 'onepager-erstellen-lassen.html', formSource: 'Onepager', v2: true, seo: {}, jsonld: null },
+  { tpl: 'shopify-shop-erstellen-lassen.html', slug: 'shopify-shop-erstellen-lassen.html', formSource: 'Shopify-Shop', v2: true, seo: {}, jsonld: null },
   {
     tpl: 'automatisierung.html', slug: 'automatisierung.html', formSource: 'Automatisierung', v2: true,
     seo: {
@@ -265,7 +271,11 @@ function expandPartials(html) {
 }
 
 const outNameOf = (page) => (page.tpl === 'index.html' ? 'index.html' : page.slug);
-const enFileExists = (page) => !!page.seo.en; // every page with English SEO texts gets an /en/ version
+// Which languages a page is built in: `only` limits it to one; otherwise German always, English when it has English SEO texts
+const builds = (page, lang) => (page.only ? page.only === lang : lang === 'de' || !!page.seo.en);
+const enFileExists = (page) => builds(page, 'en');
+// Address of a page in a language: its own file, or the page named in `alt` that replaces it in that language
+const langUrl = (page, lang) => (builds(page, lang) ? urlFor(page.slug, lang) : page.alt && page.alt[lang] ? urlFor(page.alt[lang], lang) : null);
 
 // English for redesigned pages: every text node and a few attributes are looked up in _src/en-v2.json.
 // Blocks that are already English (data-lang="en") are skipped. Missing entries are reported after the build.
@@ -359,9 +369,9 @@ function render(page, lang) {
 
   const headExtra = [
     `<link rel="canonical" href="${selfUrl}">`,
-    `<link rel="alternate" hreflang="de" href="${urlFor(page.slug, 'de')}">`,
-    ...(enFileExists(page) ? [`<link rel="alternate" hreflang="en" href="${urlFor(page.slug, 'en')}">`] : []),
-    `<link rel="alternate" hreflang="x-default" href="${urlFor(page.slug, 'de')}">`,
+    ...(langUrl(page, 'de') ? [`<link rel="alternate" hreflang="de" href="${langUrl(page, 'de')}">`] : []),
+    ...(langUrl(page, 'en') ? [`<link rel="alternate" hreflang="en" href="${langUrl(page, 'en')}">`] : []),
+    `<link rel="alternate" hreflang="x-default" href="${langUrl(page, 'de') || selfUrl}">`,
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="Click-Capybara">`,
     `<meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_US'}">`,
@@ -399,8 +409,8 @@ function render(page, lang) {
 
   // 4. language toggle links + active state
   // (the error page switches language to the home page of the other language)
-  const deUrl = page.noindex ? BASE + '/' : urlFor(page.slug, 'de');
-  const enUrl = page.noindex ? BASE + '/en/' : enFileExists(page) ? urlFor(page.slug, 'en') : BASE + '/en/';
+  const deUrl = page.noindex ? BASE + '/' : langUrl(page, 'de') || BASE + '/';
+  const enUrl = page.noindex ? BASE + '/en/' : langUrl(page, 'en') || BASE + '/en/';
   for (const [id, l] of [['lang-en', 'en'], ['lang-de', 'de'], ['mobile-lang-en', 'en'], ['mobile-lang-de', 'de']]) {
     const el = $('#' + id);
     if (!el.length) continue;
@@ -421,6 +431,7 @@ function render(page, lang) {
       const href = el.attr('href');
       const m = href && href.match(/^\/((?:fallbeispiel-onlineshop|google-ads-kosten|google-ads|local-hero-kit|automatisierung|preise|tools|free-script|privacy|impressum|nonogrid))?(#.*)?$/);
       if (m) el.attr('href', '/en/' + (m[1] || '') + (m[2] || ''));
+      else if (href && /^\/(website-erstellen-lassen|onepager-erstellen-lassen|shopify-shop-erstellen-lassen)(#.*)?$/.test(href)) el.attr('href', '/en/local-hero-kit');
     });
   }
 
@@ -562,9 +573,9 @@ function versionAssets(html) {
 
 for (const page of PAGES) {
   const outName = outNameOf(page);
-  fs.writeFileSync(path.join(DIST, outName), versionAssets(render(page, 'de')));
-  fs.writeFileSync(path.join(DIST, 'en', outName), versionAssets(render(page, 'en')));
-  console.log(`built /${outName} + /en/${outName}`);
+  const langs = ['de', 'en'].filter((l) => builds(page, l));
+  for (const l of langs) fs.writeFileSync(path.join(DIST, l === 'de' ? '' : 'en', outName), versionAssets(render(page, l)));
+  console.log('built ' + langs.map((l) => (l === 'de' ? '/' : '/en/') + outName).join(' + '));
 }
 
 // sitemap with hreflang annotations
@@ -572,14 +583,14 @@ const today = new Date().toISOString().slice(0, 10);
 const urls = [];
 for (const page of PAGES) {
   if (page.noindex) continue;
-  const hasEn = enFileExists(page);
-  for (const lang of hasEn ? ['de', 'en'] : ['de']) {
+  const de = langUrl(page, 'de'), en = langUrl(page, 'en');
+  for (const lang of ['de', 'en'].filter((l) => builds(page, l))) {
     urls.push(`  <url>
     <loc>${urlFor(page.slug, lang)}</loc>
-    <lastmod>${today}</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="${urlFor(page.slug, 'de')}"/>${hasEn ? `
-    <xhtml:link rel="alternate" hreflang="en" href="${urlFor(page.slug, 'en')}"/>` : ''}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor(page.slug, 'de')}"/>
+    <lastmod>${today}</lastmod>${de ? `
+    <xhtml:link rel="alternate" hreflang="de" href="${de}"/>` : ''}${en ? `
+    <xhtml:link rel="alternate" hreflang="en" href="${en}"/>` : ''}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${de || urlFor(page.slug, lang)}"/>
   </url>`);
   }
 }
