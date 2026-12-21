@@ -517,8 +517,20 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
     /* hide the round cookie button when statistics and advertising are both accepted; the footer link stays */
     function ccSync(){ try{ var ok=['analytics','advertising'].every(function(t){return localStorage.getItem('silktideCookieChoice_'+t)==='true'}); document.documentElement.classList.toggle('cc-all',ok);}catch(e){} }
     ccSync();
+    /* anonymous banner statistics: only "shown" / "decided" / "changed" is sent, no ID, no cookie (functions/api/consent.js) */
+    function ccHas(t){ return localStorage.getItem('silktideCookieChoice_'+t)==='true'; }
+    function ccState(){ var a=ccHas('analytics'), b=ccHas('advertising'); return a&&b?'all':a?'analytics':b?'advertising':'none'; }
+    function ccDecided(){ return localStorage.getItem('silktideCookieBanner_InitialChoice')!==null; }
+    function ccSend(e,c){ try{ fetch('/api/consent',{method:'POST',body:JSON.stringify({e:e,c:c,l:document.documentElement.lang}),keepalive:true,credentials:'omit'}).catch(function(){}); }catch(x){} }
+    var ccOpen=!ccDecided(), ccLast=ccState();
+    /* once per visit: not again on the next page. Nonogrid has no banner, so coming from there counts as an entry */
+    function ccShown(){ var r=document.referrer; if(r.indexOf(location.origin+'/')===0&&!/\/nonogrid(\.html)?$/.test(r)) return;
+        (function wait(){ if(document.documentElement.classList.contains('cc-intro')) setTimeout(wait,300); else ccSend('shown'); })(); }
+    function ccSettled(){ ccSync(); setTimeout(function(){ ccSync(); if(!ccDecided()) return; var s=ccState();
+        if(ccOpen){ ccOpen=false; ccSend('choice',s); } else if(s!==ccLast) ccSend('change',s);
+        ccLast=s; },0); }
     silktideCookieBannerManager.updateCookieBannerConfig({
-        onAcceptAll: ccSync, onRejectAll: ccSync, onPreferencesClose: function(){ setTimeout(ccSync,0); },
+        onBannerOpen: ccShown, onAcceptAll: ccSettled, onRejectAll: ccSettled, onPreferencesClose: ccSettled,
         background: { showBackground: true },
         cookieIcon: { position: "bottomLeft" },
         cookieTypes: [
@@ -588,7 +600,7 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
         <div class="container mx-auto px-6 max-w-3xl">
             <p class="text-xs font-bold tracking-widest text-brand uppercase mb-3"><span>Legal</span></p>
             <h1 class="text-3xl md:text-4xl font-black text-gray-900"><span>Privacy Policy</span></h1>
-            <p class="text-sm text-gray-400 mt-2"><span>Last updated: 18 November 2026</span></p>
+            <p class="text-sm text-gray-400 mt-2"><span>Last updated: 21 December 2026</span></p>
         </div>
     </section>
 
@@ -642,6 +654,7 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
                     <h2>4. Cookie banner (consent management)</h2>
                     <p>We use the Silktide Consent Manager. The software is served from this website itself. It stores your choice in your browser's local storage (localStorage) so you are not asked again on every visit.</p>
                     <p>You can change or withdraw your choice at any time via the cookie icon at the bottom left. Basis: Art. 6(1)(c) GDPR (proof of consent) and § 25(2) no. 2 TDDDG.</p>
+                    <p><strong>Anonymous banner statistics:</strong> We count how often the cookie banner is shown and which choice is made or later changed. Your browser reports this event to our website. Only daily totals are stored, split by choice, language and device type (phone or desktop). We store no IP address, no identifier and no exact time, and set no cookie. These totals cannot be traced back to you. The figures are kept in a database at Cloudflare (see section 3). The basis for the brief processing during transmission is our legitimate interest in checking and improving the banner (Art. 6(1)(f) GDPR).</p>
                 </div>
 
                 <div class="section-block">

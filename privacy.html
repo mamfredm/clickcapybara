@@ -517,8 +517,20 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
     /* hide the round cookie button when statistics and advertising are both accepted; the footer link stays */
     function ccSync(){ try{ var ok=['analytics','advertising'].every(function(t){return localStorage.getItem('silktideCookieChoice_'+t)==='true'}); document.documentElement.classList.toggle('cc-all',ok);}catch(e){} }
     ccSync();
+    /* anonymous banner statistics: only "shown" / "decided" / "changed" is sent, no ID, no cookie (functions/api/consent.js) */
+    function ccHas(t){ return localStorage.getItem('silktideCookieChoice_'+t)==='true'; }
+    function ccState(){ var a=ccHas('analytics'), b=ccHas('advertising'); return a&&b?'all':a?'analytics':b?'advertising':'none'; }
+    function ccDecided(){ return localStorage.getItem('silktideCookieBanner_InitialChoice')!==null; }
+    function ccSend(e,c){ try{ fetch('/api/consent',{method:'POST',body:JSON.stringify({e:e,c:c,l:document.documentElement.lang}),keepalive:true,credentials:'omit'}).catch(function(){}); }catch(x){} }
+    var ccOpen=!ccDecided(), ccLast=ccState();
+    /* once per visit: not again on the next page. Nonogrid has no banner, so coming from there counts as an entry */
+    function ccShown(){ var r=document.referrer; if(r.indexOf(location.origin+'/')===0&&!/\/nonogrid(\.html)?$/.test(r)) return;
+        (function wait(){ if(document.documentElement.classList.contains('cc-intro')) setTimeout(wait,300); else ccSend('shown'); })(); }
+    function ccSettled(){ ccSync(); setTimeout(function(){ ccSync(); if(!ccDecided()) return; var s=ccState();
+        if(ccOpen){ ccOpen=false; ccSend('choice',s); } else if(s!==ccLast) ccSend('change',s);
+        ccLast=s; },0); }
     silktideCookieBannerManager.updateCookieBannerConfig({
-        onAcceptAll: ccSync, onRejectAll: ccSync, onPreferencesClose: function(){ setTimeout(ccSync,0); },
+        onBannerOpen: ccShown, onAcceptAll: ccSettled, onRejectAll: ccSettled, onPreferencesClose: ccSettled,
         background: { showBackground: true },
         cookieIcon: { position: "bottomLeft" },
         cookieTypes: [
@@ -588,7 +600,7 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
         <div class="container mx-auto px-6 max-w-3xl">
             <p class="text-xs font-bold tracking-widest text-brand uppercase mb-3"><span>Rechtliches</span></p>
             <h1 class="text-3xl md:text-4xl font-black text-gray-900"><span>Datenschutzerklärung</span></h1>
-            <p class="text-sm text-gray-400 mt-2"><span>Stand: 18. November 2026</span></p>
+            <p class="text-sm text-gray-400 mt-2"><span>Stand: 21. Dezember 2026</span></p>
         </div>
     </section>
 
@@ -639,6 +651,7 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
                     <h2>4. Cookie-Banner (Einwilligungsverwaltung)</h2>
                     <p>Wir nutzen den Silktide Consent Manager. Die Software wird von dieser Website selbst ausgeliefert. Deine Auswahl speichert sie im lokalen Speicher (localStorage) deines Browsers, damit du nicht bei jedem Besuch erneut gefragt wirst.</p>
                     <p>Du kannst deine Auswahl jederzeit über das Cookie-Symbol unten links ändern oder widerrufen. Grundlage: Art. 6 Abs. 1 lit. c DSGVO (Nachweis der Einwilligung) sowie § 25 Abs. 2 Nr. 2 TDDDG.</p>
+                    <p><strong>Anonyme Banner-Statistik:</strong> Wir zählen, wie oft der Cookie-Banner angezeigt wird und welche Auswahl getroffen oder später geändert wird. Dafür meldet dein Browser diesen Vorgang an unsere Website. Gespeichert werden nur Tagessummen, getrennt nach Auswahl, Sprache und Geräteart (Handy oder Desktop). Wir speichern dabei keine IP-Adresse, keine Kennung und keine genaue Uhrzeit und setzen kein Cookie. Rückschlüsse auf dich sind mit diesen Summen nicht möglich. Die Zahlen liegen in einer Datenbank bei Cloudflare (siehe Abschnitt 3). Grundlage für die kurzzeitige Verarbeitung bei der Übertragung ist unser berechtigtes Interesse, den Banner zu prüfen und zu verbessern (Art. 6 Abs. 1 lit. f DSGVO).</p>
                 </div>
 
                 <div class="section-block">
