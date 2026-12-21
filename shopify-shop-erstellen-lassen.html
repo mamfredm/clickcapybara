@@ -516,8 +516,20 @@ html.cc-intro #silktide-wrapper,html.cc-intro #silktide-backdrop{display:none !i
     /* hide the round cookie button when statistics and advertising are both accepted; the footer link stays */
     function ccSync(){ try{ var ok=['analytics','advertising'].every(function(t){return localStorage.getItem('silktideCookieChoice_'+t)==='true'}); document.documentElement.classList.toggle('cc-all',ok);}catch(e){} }
     ccSync();
+    /* anonymous banner statistics: only "shown" / "decided" / "changed" is sent, no ID, no cookie (functions/api/consent.js) */
+    function ccHas(t){ return localStorage.getItem('silktideCookieChoice_'+t)==='true'; }
+    function ccState(){ var a=ccHas('analytics'), b=ccHas('advertising'); return a&&b?'all':a?'analytics':b?'advertising':'none'; }
+    function ccDecided(){ return localStorage.getItem('silktideCookieBanner_InitialChoice')!==null; }
+    function ccSend(e,c){ try{ fetch('/api/consent',{method:'POST',body:JSON.stringify({e:e,c:c,l:document.documentElement.lang}),keepalive:true,credentials:'omit'}).catch(function(){}); }catch(x){} }
+    var ccOpen=!ccDecided(), ccLast=ccState();
+    /* once per visit: not again on the next page. Nonogrid has no banner, so coming from there counts as an entry */
+    function ccShown(){ var r=document.referrer; if(r.indexOf(location.origin+'/')===0&&!/\/nonogrid(\.html)?$/.test(r)) return;
+        (function wait(){ if(document.documentElement.classList.contains('cc-intro')) setTimeout(wait,300); else ccSend('shown'); })(); }
+    function ccSettled(){ ccSync(); setTimeout(function(){ ccSync(); if(!ccDecided()) return; var s=ccState();
+        if(ccOpen){ ccOpen=false; ccSend('choice',s); } else if(s!==ccLast) ccSend('change',s);
+        ccLast=s; },0); }
     silktideCookieBannerManager.updateCookieBannerConfig({
-        onAcceptAll: ccSync, onRejectAll: ccSync, onPreferencesClose: function(){ setTimeout(ccSync,0); },
+        onBannerOpen: ccShown, onAcceptAll: ccSettled, onRejectAll: ccSettled, onPreferencesClose: ccSettled,
         background: { showBackground: true },
         cookieIcon: { position: "bottomLeft" },
         cookieTypes: [
